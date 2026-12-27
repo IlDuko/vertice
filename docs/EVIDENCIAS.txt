@@ -1,0 +1,120 @@
+VÉRTICE 1.0.0 · Comprobaciones locales en Windows x64
+Extractos de las pruebas, sin rutas locales ni identificadores de la sesión.
+
+1. Pruebas ordinarias y vistas · 26 de diciembre de 2026
+test native::input::tests::hidpi_and_small_work_areas_keep_the_complete_editor_accessible ... ok
+test ui::tests::contrast_of_both_themes_is_preserved_for_custom_accents ... ok
+test ui::tests::review_views ... ignored, Requiere Direct3D 11. Guarda capturas del búfer propio en .qa/views
+test storage::tests::interrupted_write_and_corruption_preserve_backup ... ok
+test ui::tests::profile_edits_restores_visibility_and_preferences ... ok
+test ui::tests::startup_and_verification_require_explicit_actions ... ok
+test ui::tests::click_pick_edit_and_undo_through_ui ... ok
+test ui::tests::named_design_rename_duplicate_delete_cancel_and_filters ... ok
+test ui::tests::reset_and_restore_confirmation_are_reversible_or_cancellable ... ok
+test ui::tests::navigation_edit_layers_grid_zoom_and_profiles ... ok
+test ui::tests::every_library_transfer_menu_dispatches_the_correct_operation ... ok
+test ui::tests::layer_clicks_adjust_color_geometry_and_symmetry ... ok
+test ui::tests::every_component_and_panel_can_be_opened_without_changing_values ... ok
+test ui::tests::adding_all_shapes_and_editing_a_ring_via_the_ui ... ok
+test ui::tests::style_controls_and_keyboard_undo_redo_work ... ok
+test result: ok. 14 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.57s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test multiple_displays_keep_physical_center_and_fallback ... ok
+test arms_have_precise_pixel_bounds_and_gap ... ok
+test arm_parameters_and_individual_transforms_affect_the_export ... ok
+test circle_can_be_filled_or_hollow ... ok
+test factory_ids_stay_reserved_and_overflow_falls_back_to_a_free_id ... ok
+test independent_arms_respect_enabled_state_and_linking ... ok
+test odd_sized_viewports_center_the_dot_on_the_correct_axis ... ok
+test odd_width_lines_align_and_layer_order_changes_compositing ... ok
+test atomic_writes_replace_without_leaving_temp_files ... ok
+test design_and_complete_profile_roundtrip_without_id_collision ... ok
+test extreme_designs_are_bounded ... ok
+test imported_profile_rejects_mismatches_and_keeps_current_library ... ok
+test offsets_in_screen_gaps_and_partial_intersections ... ok
+test all_presets_render_distinct_transparent_graphics ... ok
+test reject_damaged_files_unknown_versions_and_invalid_bounds ... ok
+test profile_selection_is_explicit_and_case_insensitive ... ok
+test outline_shadow_glow_rotation_and_motion_affect_pixels ... ok
+test rejects_invalid_fields_and_out_of_range_editor_data ... ok
+test profiles_can_grow_and_shortcut_cycles_wrap_cleanly ... ok
+test normalized_image_preserves_aspect_alpha_and_original_after_tint ... ok
+test thumbnail_cache_and_layer_deserialization_are_bounded ... ok
+test reject_external_svg_resources_and_fake_formats ... ok
+test share_limits_are_applied_to_expanded_json ... ok
+test shared_presets_keep_exact_pixels_and_metadata ... ok
+test import_png_webp_and_svg_is_self_contained ... ok
+test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.47s
+test emergency_is_immediate_even_before_returning_to_the_event_loop ... ignored, Requiere una sesión interactiva de Windows
+test overlay_transparent_without_focus ... ignored, Requiere una sesión interactiva de Windows
+test shortcut_conflict_is_reported_and_released ... ignored, Requiere una sesión interactiva de Windows
+test offline_update_integrity ... ok
+test result: ok. 1 passed; 0 failed; 3 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+normal  (1244, 785)  1x   WARP=false
+small  (930, 535)  1x   WARP=false
+light  (1536, 1000)  1.5x   WARP=true
+narrow  (768, 480)  1x   WARP=true
+test ui::tests::review_views ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 14 filtered out; finished in 2.90s
+
+2. Pruebas de escritorio · tres repeticiones el 26 de diciembre de 2026
+Prueba 1
+test emergency_is_immediate_even_before_returning_to_the_event_loop ... ok
+test overlay_transparent_without_focus ... Center 55,74; BGR = 0000ff; corner = ffffff; focus unchanged, hit target is the receiver
+ok
+test shortcut_conflict_is_reported_and_released ... ok
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 0.20s
+Prueba 2
+test emergency_is_immediate_even_before_returning_to_the_event_loop ... ok
+test overlay_transparent_without_focus ... Center 55,74; BGR = 0000ff; corner = ffffff; focus unchanged, hit target is the receiver
+ok
+test shortcut_conflict_is_reported_and_released ... ok
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 0.22s
+Prueba 3
+test emergency_is_immediate_even_before_returning_to_the_event_loop ... ok
+test overlay_transparent_without_focus ... Center 55,74; BGR = 0000ff; corner = ffffff; focus unchanged, hit target is the receiver
+ok
+test shortcut_conflict_is_reported_and_released ... ok
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 0.21s
+
+3. Prueba de clic recibida el 23 de diciembre, previa a la variante de muestreo simultáneo
+Center 110,100; BGR = 0000ff; corner = ffffff; focus unchanged, hit target is the receiver
+Received click at 102,102
+test overlay_transparent_without_focus ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 3.47s
+La variante más exigente del 26 de diciembre quedó sin confirmar. Véase PRUEBAS.md.
+
+4. Prueba de instalación por usuario · 26 de diciembre de 2026
+OK  Conserva directorios ajenos
+OK  Rechaza carpeta portátil
+OK  Instalación por usuario en la carpeta de prueba
+OK  Selección de binario x64 y SHA-256
+OK  Registro de Aplicaciones de Windows
+OK  Vértice.lnk
+OK  Desinstalar Vértice.lnk
+OK  README.md
+OK  LICENCIAS.txt
+OK  Guia.html
+OK  Reinstalación sobre la misma versión
+OK  Mantiene una sola instalación registrada
+OK  Guía autónoma sin cambios
+OK  Arranque y generación de datos aislados
+OK  Rechaza reemplazar el ejecutable en uso
+OK  Cierre limpio de la aplicación instalada
+OK  Desinstalación del programa
+OK  Eliminación de entradas y accesos directos de la prueba
+OK  Conservación de la biblioteca de prueba
+
+5. Prueba de la distribución portátil x64 · 26 de diciembre de 2026
+OK  Binario y modo portátil x64
+OK  Primer inicio y carpeta Datos
+OK  Valores iniciales
+OK  Mira visible con el editor minimizado
+OK  La segunda ejecución abre la ventana de la instancia única
+OK  Una sola instancia
+OK  Recuperación tras terminación abrupta y arranque con WARP
+OK  Preferencias sin alteraciones después de reiniciar
+OK  Apartado del archivo dañado y reparación del JSON principal
+OK  Recuperación del perfil original con la mira oculta y la copia intacta
+OK  Datos de la edición instalada sin cambios

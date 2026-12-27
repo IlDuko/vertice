@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Guía de uso · Vértice</title>
+<style>
+:root{color-scheme:dark;--base:#0e1116;--surface:#181e27;--text:#f3f7fc;--muted:#bec9db;--mint:#61efc4;--line:#323c4c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--text);font:17px/1.6 "Segoe UI",system-ui,sans-serif}
+main,header,footer{width:min(100% - 44px,1000px);margin-inline:auto}
+header,footer,.brand,nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding:24px 0}
+.brand{font-size:23px;font-weight:700;gap:9px}
+nav{font-size:15px;gap:22px}a{color:var(--mint);text-underline-offset:.25em}nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.15;letter-spacing:-.025em;margin:0 0 16px}h1{font-size:clamp(38px,6vw,64px);max-width:16em}h2{font-size:clamp(27px,4vw,35px)}h3{font-size:21px}
+p,ul,ol{margin:0 0 18px;color:var(--muted)}li{padding:4px 0}ul,ol{padding-left:1.25em}li::marker{color:var(--mint)}strong{color:var(--text);font-weight:600}
+.eyebrow{color:var(--mint);font-size:13px;text-transform:uppercase;letter-spacing:.17em;font-weight:700;margin-bottom:16px}
+.intro{font-size:20px;max-width:43em}.pair{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+section{padding-top:48px}section+section{margin-top:44px;border-top:1px solid var(--line)}
+figure{margin:26px 0}img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:13px}figcaption{color:var(--muted);font-size:14px;margin-top:9px}
+aside{padding:18px 22px;background:var(--surface);border-radius:10px;border-left:4px solid var(--mint)}
+kbd,code{font: .93em "Cascadia Mono",Consolas,monospace;overflow-wrap:anywhere}
+kbd{color:var(--text);border:1px solid var(--line);background:var(--surface);white-space:nowrap;border-radius:6px;padding:3px 7px}
+table{width:100%;border-collapse:collapse;margin:16px 0 20px}th,td{text-align:left;border-bottom:1px solid var(--line);padding:10px 10px 10px 0}th{color:var(--mint);font-weight:600}
+details{padding:16px 0;border-bottom:1px solid var(--line)}details p{margin:12px 0 0}summary{cursor:pointer;font-weight:600}summary::marker{color:var(--mint)}
+footer{padding:38px 0 40px;color:var(--muted);font-size:15px}
+@media(max-width:700px){.pair{grid-template-columns:1fr;gap:16px}nav{gap:12px}body{font-size:16px}main,header,footer{width:calc(100% - 32px)}kbd{font-size:12px}}
+@media print{ :root{color-scheme:light;--base:#fff;--surface:#fff;--text:#12161c;--muted:#181d24;--mint:#006147;--line:#aaa}body{font-size:11pt}nav,footer a{display:none}section{padding-top:16px}section+section{margin-top:16px}h1,h2,h3{break-after:avoid}figure,aside,tr{break-inside:avoid}img{max-width:16cm}}
+</style>
+</head>
+<body>
+<header id="inicio">
+<div class="brand"><svg aria-hidden="true" width="35" height="32" viewBox="0 0 36 32" fill="currentColor" style="color:var(--mint)"><path d="M0 1h7l11 23L29 1h7L21 31h-6Z"/><path d="m18 0 6 6-6 6-6-6Z"/></svg>Vértice</div>
+<nav aria-label="Guía"><a href="#editar">Diseñador</a><a href="#perfiles">Perfiles</a><a href="#atajos">Atajos</a><a href="#ayuda">Ayuda</a></nav>
+</header>
+<main>
+<section>
+<p class="eyebrow">Guía de uso · Windows · 1.0.0</p>
+<h1>Tu primera mira</h1>
+<p class="intro">Prueba una de las 36 miras de la biblioteca, comprueba su posición y deja el editor en la bandeja de Windows mientras juegas.</p>
+<ol>
+<li>Abre <strong>Vértice</strong> desde Inicio o ejecuta el archivo <strong>vertice.exe</strong> de la carpeta portátil ya extraída. En una copia independiente, abre el ejecutable de tu arquitectura.</li>
+<li>En <strong>Inicio</strong>, selecciona una tarjeta. Cambia el fondo con el menú bajo la escena. El zoom de la vista previa no cambia el tamaño de la mira en la pantalla.</li>
+<li>En <strong>Overlay</strong>, elige la pantalla y pulsa <strong>Calibrar en pantalla</strong>. Ajusta X e Y en píxeles. Pulsa <kbd>Esc</kbd> para quitar el anillo de referencia.</li>
+<li>Usa <strong>Activar mira</strong> o <kbd>Ctrl + Mayús + F6</kbd>. Pulsa <strong>Minimizar</strong> abajo a la izquierda. Para volver, abre el icono de Vértice en la bandeja de Windows. La X del editor cierra la aplicación.</li>
+</ol>
+<aside><strong>Emergencia</strong> &nbsp; <kbd>Ctrl + Mayús + F11</kbd> oculta la mira, termina la calibración y desconecta la selección automática de perfiles. También puedes usar el menú del icono de la bandeja.</aside>
+<figure><img src="Inicio.png" width="1244" height="785" alt="Pantalla Inicio con el diseño Vector, seis accesos rápidos y el botón Activar mira arriba a la derecha"><figcaption>La tarjeta resaltada indica qué diseño está asignado al perfil actual. La estrella lo añade a favoritos.</figcaption></figure>
+</section>
+<section id="editar">
+<p class="eyebrow">Diseñador</p>
+<h2>Haz una variante de Vector</h2>
+<p>En <strong>Biblioteca</strong>, selecciona Vector y usa <strong>Duplicar</strong>. Abre la copia en <strong>Diseñador</strong>. Así, los perfiles que usan la mira inicial conservan su aspecto.</p>
+<figure><img src="Disenador.png" width="1244" height="785" loading="lazy" alt="Editor de la capa Cruz con brazos simétricos, controles de longitud, grosor y color y una segunda capa de punto"><figcaption>Selecciona la capa bajo la escena. El panel de la derecha muestra sus propiedades. Desplázate hacia abajo para ver el resto.</figcaption></figure>
+<div class="pair">
+<div><h3>Forma y color</h3><p>Elige la capa <strong>Cruz</strong>. Para hacer una T, desmarca <strong>Brazos simétricos</strong>, elige la flecha superior y desactiva <strong>Brazo visible</strong>. Cambia el grosor y el color. Usa el ojo para mostrar u ocultar el punto.</p></div>
+<div><h3>Precisión y contraste</h3><p>Arrastra una capa sobre la escena y haz doble clic para centrarla. Prueba las guías y la cuadrícula. En <strong>Efectos</strong>, aplica un contorno oscuro para conservar el contraste sobre fondos luminosos. Comprueba el resultado a 1×.</p></div>
+</div>
+<p>Usa <kbd>Ctrl + Z</kbd> y <kbd>Ctrl + Y</kbd> para deshacer y rehacer dentro del diseño actual. En <strong>Diseño</strong> puedes cambiar el nombre, añadir etiquetas y marcar un favorito. Los cambios se guardan automáticamente.</p>
+</section>
+<section id="perfiles">
+<p class="eyebrow">Perfiles y biblioteca</p>
+<h2>Una configuración para cada juego</h2>
+<div class="pair">
+<div><h3>Elegir un perfil</h3><p>En <strong>Perfiles</strong>, crea un perfil, asígnale un diseño y define la pantalla, escala y desplazamientos. Si el juego está en una ventana, prueba <strong>Centrar en la ventana activa</strong>. Al cambiar de ventana, la mira seguirá la nueva área de juego.</p><p>Para la selección automática, introduce el nombre del ejecutable, por ejemplo <code>juego.exe</code>, y activa la opción correspondiente. Si dos perfiles coinciden, se elige el primero. Si ninguno coincide se conserva el actual.</p></div>
+<div><h3>Compartir y guardar</h3><p>Usa <strong>Exportar</strong> para compartir una mira por código <code>VTX1-</code> o archivo JSON. Usa PNG para una imagen transparente y SVG para capas vectoriales. Exporta desde <strong>Perfiles</strong> si necesitas también la posición y la escala.</p><p>Las imágenes PNG, WebP y SVG simples se guardan dentro del diseño. Para trasladar toda la biblioteca, usa <strong>Ajustes → Datos y versión → Guardar copia</strong>. Guarda la copia en un sitio distinto a la carpeta de trabajo.</p></div>
+</div>
+</section>
+<section id="atajos">
+<p class="eyebrow">Teclado</p>
+<h2>Atajos predeterminados</h2>
+<table><thead><tr><th scope="col">Combinación</th><th scope="col">Acción global</th></tr></thead>
+<tbody>
+<tr><td><kbd>Ctrl + Mayús + F6</kbd></td><td>Activar u ocultar la mira</td></tr>
+<tr><td><kbd>Ctrl + Mayús + F7</kbd></td><td>Ocultar la mira</td></tr>
+<tr><td><kbd>Ctrl + Mayús + F8</kbd></td><td>Pasar al siguiente perfil</td></tr>
+<tr><td><kbd>Ctrl + Mayús + F9</kbd></td><td>Volver al centro en el perfil actual</td></tr>
+<tr><td><kbd>Ctrl + Mayús + F10</kbd></td><td>Asignar el siguiente diseño</td></tr>
+<tr><td><kbd>Ctrl + Mayús + F11</kbd></td><td>Parada de emergencia</td></tr>
+</tbody></table>
+<p>Los atajos globales funcionan mientras Vértice esté abierto. Para reasignarlos, entra en <strong>Ajustes → Atajos</strong> y pulsa <strong>Aplicar atajos</strong>. Dentro del editor, <kbd>Ctrl + 1</kbd> a <kbd>Ctrl + 6</kbd> cambian de sección y <kbd>F1</kbd> muestra la guía rápida.</p>
+</section>
+<section id="ayuda">
+<p class="eyebrow">Ayuda</p>
+<h2>Si algo no funciona</h2>
+<details open><summary>La mira no aparece en el juego</summary><p>Comprueba primero el escritorio. En <strong>Overlay</strong>, centra la posición, elige la pantalla correcta y selecciona <strong>Siempre que esté activa</strong>. Comprueba que haya una capa visible con opacidad. Usa ventana o pantalla completa sin bordes sólo donde las reglas permitan superposiciones. La pantalla completa exclusiva puede ocultarlas. Si el juego las bloquea, desactiva Vértice y usa las opciones admitidas por el juego.</p></details>
+<details><summary>El atajo ya está ocupado</summary><p>Abre <strong>Ajustes → Atajos</strong>, cambia la combinación marcada y vuelve a aplicarla. También puedes controlar la mira y salir desde la bandeja.</p></details>
+<details><summary>Quiero reducir el consumo</summary><p>Elige una mira fija y visibilidad permanente, selecciona el modo de ahorro y minimiza el editor. Si el controlador gráfico causa problemas, cierra la aplicación y prueba a abrirla con el parámetro <code>--software</code>.</p></details>
+<details><summary>Quiero recuperar mis perfiles</summary><p>En <strong>Ajustes → Datos y versión</strong> abre la carpeta de datos. La instalación usa <code>%LOCALAPPDATA%\Vertice</code>. La edición portátil usa <code>Datos</code> junto al ejecutable. Conserva la carpeta antes de hacer cambios. Usa <strong>Restaurar copia</strong> con un respaldo válido. La mira queda oculta al restaurar.</p></details>
+<details><summary>Quiero actualizar o desinstalar</summary><p>Cierra Vértice desde la bandeja. Usa el instalador en la misma carpeta de instalación. Para cambiarla, desinstala antes la versión anterior en <strong>Configuración → Aplicaciones</strong>. Tus datos se conservan. En la edición portátil, conserva <code>Datos</code> y <code>portable.flag</code>. Verifica la suma SHA-256 de las actualizaciones con una fuente de confianza.</p></details>
+</section>
+</main>
+<footer><span>Vértice · Guía disponible sin conexión</span><a href="#inicio">Volver al principio ↑</a></footer>
+</body>
+</html>

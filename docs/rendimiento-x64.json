@@ -1,0 +1,38 @@
+{
+  "ReleaseSHA256": "EF77F804D7E78122CAA620F0AD6AB1972001A689092AEE355E738D28B5292AED",
+  "OS": "10.0.26100.0",
+  "Architecture": "x64",
+  "OffsetX": -855,
+  "OffsetY": -442,
+  "Open": {
+    "DurationSeconds": 30.331,
+    "LogicalProcessors": 12,
+    "CPUPercent": 0.1116,
+    "CPUOneCorePercent": 1.3394,
+    "AverageMiB": 70.7,
+    "MinMiB": 70.69,
+    "MaxMiB": 70.7,
+    "PrivateMiB": 84.29,
+    "GPUEngines": 18,
+    "GPUBusiestPercent": 0.0,
+    "Handles": 455
+  },
+  "Tray": {
+    "DurationSeconds": 30.331,
+    "LogicalProcessors": 12,
+    "CPUPercent": 0.073,
+    "CPUOneCorePercent": 0.8757,
+    "AverageMiB": 29.39,
+    "MinMiB": 29.24,
+    "MaxMiB": 29.45,
+    "PrivateMiB": 9.8,
+    "GPUEngines": 0,
+    "GPUBusiestPercent": null,
+    "Handles": 324
+  },
+  "Events": [
+    "first_present_ms=310 renderer=GPU",
+    "first_overlay_ms=312 shown=true",
+    "elapsed_ms=69035 overlay_rasters=1"
+  ]
+}
