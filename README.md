@@ -1,3 +1,9 @@
+> **Descargas y código completo**
+>
+> [Instalador de Windows y versiones portátiles](https://github.com/IlDuko/vertice/releases/tag/v1.0.0) · [Descargar proyecto fuente completo](https://github.com/IlDuko/vertice/releases/download/v1.0.0/Vertice-Source.zip)
+>
+> El árbol de archivos de este repositorio está incompleto. Para compilar y consultar los documentos vinculados, descarga y extrae `Vertice-Source.zip`.
+
 # Vértice 1.0.0
 
 Editor de miras y superposición visual para Windows. Funciona sin conexión, con una biblioteca inicial de 36 diseños y guardado automático. Elige una mira, actívala y minimiza el editor. La mira aparece sobre las ventanas compatibles y deja pasar el ratón.
