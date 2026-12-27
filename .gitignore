@@ -1,0 +1,6 @@
+/.dev/
+/target/
+/dist/
+*.pdb
+*.tmp
+/.qa/
