@@ -2,7 +2,7 @@
 >
 > [Instalador de Windows y versiones portátiles](https://github.com/IlDuko/vertice/releases/tag/v1.0.0) · [Descargar proyecto fuente completo](https://github.com/IlDuko/vertice/releases/download/v1.0.0/Vertice-Source.zip)
 >
-> El árbol de archivos de este repositorio está incompleto. Para compilar y consultar los documentos vinculados, descarga y extrae `Vertice-Source.zip`.
+> El código fuente completo está disponible en la rama principal y en el archivo de la versión.
 
 # Vértice 1.0.0
 
